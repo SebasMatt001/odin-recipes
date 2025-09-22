@@ -1,1 +1,1 @@
-# odin-recipes
+Create a website with a main index page with links to some recipes.Just a bit of HTML practice.
